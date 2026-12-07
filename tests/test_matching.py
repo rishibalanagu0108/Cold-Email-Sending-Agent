@@ -37,8 +37,8 @@ def test_ineligible_claim_cannot_be_marked_eligible(change: dict, message: str) 
 
 
 def test_stale_job_and_low_score_are_rejected() -> None:
-    stale = candidate_payload(posted_at=datetime.now(UTC) - timedelta(days=8))
-    with pytest.raises(ValidationError, match="older than seven days"):
+    stale = candidate_payload(posted_at=datetime.now(UTC) - timedelta(days=16))
+    with pytest.raises(ValidationError, match="older than 15 days"):
         PreparationBundle.model_validate(bundle_payload("resume-1", [stale]))
 
     low = candidate_payload()

@@ -2,16 +2,21 @@ from __future__ import annotations
 
 import argparse
 import json
+from uuid import uuid4
 from pathlib import Path
 
 import uvicorn
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from outreach.bundles import import_bundle, load_bundle
 from outreach.config import get_settings
 from outreach.context import build_preparation_context
 from outreach.db import create_database_engine
+from outreach.drafts import approve_draft
 from outreach.local_files import write_private_text
+from outreach.mail import GmailSMTPTransport, send_approved_batch
+from outreach.models import Draft
 from outreach.resume import import_resume
 from outreach.web import create_app
 
@@ -21,6 +26,18 @@ def build_parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("status")
     commands.add_parser("serve")
+
+    draft = commands.add_parser("draft")
+    draft_commands = draft.add_subparsers(dest="draft_command", required=True)
+    draft_approve = draft_commands.add_parser("approve")
+    draft_approve.add_argument("draft_id")
+
+    send = commands.add_parser("send")
+    send_commands = send.add_subparsers(dest="send_command", required=True)
+    send_approved = send_commands.add_parser("approved")
+    send_approved.add_argument("--draft-id", action="append", dest="draft_ids")
+    send_approved.add_argument("--batch-key", default=None)
+    send_approved.add_argument("--pace-seconds", type=float, default=30)
 
     resume = commands.add_parser("resume")
     resume_commands = resume.add_subparsers(dest="resume_command", required=True)
@@ -56,6 +73,28 @@ def main() -> None:
         return
 
     with Session(engine) as session:
+        if args.command == "draft":
+            approval = approve_draft(session, args.draft_id)
+            print(json.dumps({"draft_id": args.draft_id, "approved_at": approval.approved_at.isoformat()}))
+            return
+
+        if args.command == "send":
+            draft_ids = args.draft_ids or list(
+                session.scalars(select(Draft.id).where(Draft.status == "approved")).all()
+            )
+            if not draft_ids:
+                raise SystemExit("No approved drafts available")
+            result = send_approved_batch(
+                session,
+                draft_ids,
+                sender=settings.gmail_address or "",
+                transport=GmailSMTPTransport.from_settings(settings),
+                batch_key=args.batch_key or f"cli-{uuid4()}",
+                pace_seconds=args.pace_seconds,
+            )
+            print(json.dumps(result.__dict__))
+            return
+
         if args.command == "resume":
             version = import_resume(session, args.path, settings.local_data_dir)
             session.commit()

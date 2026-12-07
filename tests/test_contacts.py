@@ -21,7 +21,12 @@ from tests.factories import make_bundle
         ("early", "Recruiter", False),
         ("medium", "CTO", True),
         ("medium", "Engineering Manager", True),
+        ("medium", "Official India company inbox", True),
         ("large", "Senior Technical Recruiter", True),
+        ("large", "Field CTO", True),
+        ("large", "Team Engineering Lead", True),
+        ("large", "Lead Software Engineer", True),
+        ("early", "Official careers inbox", True),
         ("large", "Sales Manager", False),
     ],
 )

@@ -11,10 +11,11 @@ from sqlalchemy.orm import Session
 
 from outreach.contacts import ContactInput as ContactRecordInput
 from outreach.contacts import store_verified_contact
+from outreach.config import get_settings
 from outreach.drafts import draft_revision_hash, validate_draft_text
 from outreach.foundation import company_eligibility, get_or_create_company, get_or_create_job
 from outreach.identity import job_fingerprint, normalize_domain
-from outreach.matching import AI_ROLE_FAMILIES
+from outreach.matching import SUPPORTED_ROLE_FAMILIES
 from outreach.models import (
     DiscoveryRun,
     Draft,
@@ -130,7 +131,7 @@ class CandidateInput(StrictModel):
             return self
 
         problems: list[str] = []
-        if self.role_family not in AI_ROLE_FAMILIES:
+        if self.role_family not in SUPPORTED_ROLE_FAMILIES:
             problems.append("unsupported AI role family")
         if not self.is_open:
             problems.append("job is closed")
@@ -187,12 +188,15 @@ class PreparationBundle(StrictModel):
         if len(domains) != len(set(domains)):
             raise ValueError("Eligible candidates must contain distinct companies")
         generated = _aware(self.generated_at)
+        freshness_days = get_settings().job_freshness_days
         for candidate in eligible:
             posted = _aware(candidate.posted_at)  # type: ignore[arg-type]
             if posted > generated + timedelta(days=1):
                 raise ValueError(f"{candidate.company_name}: posted date is in the future")
-            if generated - posted > timedelta(days=7):
-                raise ValueError(f"{candidate.company_name}: job is older than seven days")
+            if generated - posted > timedelta(days=freshness_days):
+                raise ValueError(
+                    f"{candidate.company_name}: job is older than {freshness_days} days"
+                )
         return self
 
 

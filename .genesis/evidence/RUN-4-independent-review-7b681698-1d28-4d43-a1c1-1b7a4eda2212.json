@@ -1,0 +1,13 @@
+{
+  "task": "RUN-4",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "7b681698-1d28-4d43-a1c1-1b7a4eda2212",
+  "human": "Rishik Kumar",
+  "reason": "The user explicitly approved all four reviewed drafts; final evidence now also confirms those exact four messages and resume attachments in Gmail Sent.",
+  "observed_at": "2026-10-10T14:46:10.320Z",
+  "source_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "config_hash": "51a504abcd1363cdb7e84892a199ccaa71915a5e244c0bae6641b72600517dad",
+  "reviewed_proofs": "e8c2971a26484880041dbe05596c21c13959d231b58b87dcaca4cd22ac8d4df5",
+  "hash": "823dbe6d46553dea1dd0e0c5255b09fee301cee9e425c72527e2469069e6f652"
+}

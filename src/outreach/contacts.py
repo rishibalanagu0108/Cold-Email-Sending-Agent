@@ -25,11 +25,16 @@ ROLE_PATTERNS = {
         r"hiring manager",
         r"human resources",
         r"\bhr\b",
+        r"\bfield cto\b",
+        r"\bteam engineering lead\b",
+        r"\blead software engineer\b",
         r"engineering manager",
         r"director of engineering",
         r"\bvp\b.*engineering",
     ),
 }
+
+OFFICIAL_INBOX_PATTERN = r"\bofficial\b.*\b(?:careers?|recruiting|company)\s+inbox\b"
 
 
 @dataclass(frozen=True)
@@ -46,7 +51,9 @@ def contact_role_matches(company_stage: str, role: str) -> bool:
     if not patterns:
         patterns = tuple(pattern for group in ROLE_PATTERNS.values() for pattern in group)
     normalized_role = " ".join(role.lower().split())
-    return any(re.search(pattern, normalized_role) for pattern in patterns)
+    return bool(re.search(OFFICIAL_INBOX_PATTERN, normalized_role)) or any(
+        re.search(pattern, normalized_role) for pattern in patterns
+    )
 
 
 def store_verified_contact(session: Session, company: Company, candidate: ContactInput) -> Contact:

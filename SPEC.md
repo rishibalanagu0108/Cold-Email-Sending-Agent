@@ -4,13 +4,13 @@
 
 ## 1. Product summary
 
-AI Job Outreach is a single-user, local web application supported by a manually operated Codex CLI workflow. It discovers recent AI-related vacancies, matches them to the user's resume, researches each company and a suitable professional contact, creates evidence-grounded cold-email drafts, and places those drafts in an approval queue. Only the user can approve and initiate sending through Gmail.
+AI Job Outreach is a single-user, local web application supported by a manually operated Codex CLI workflow. It discovers recent AI and full-stack engineering vacancies, matches them to the user's resume, researches each company and a suitable professional contact, creates evidence-grounded cold-email drafts, and places those drafts in an approval queue. Only the user can approve and initiate sending through Gmail.
 
 The MVP optimizes for relevance, factual accuracy, deduplication, and control—not maximum outreach volume.
 
 ## Problem
 
-Finding suitable AI roles and writing genuinely specific outreach is repetitive and error-prone. A useful workflow must:
+Finding suitable AI and full-stack engineering roles and writing genuinely specific outreach is repetitive and error-prone. A useful workflow must:
 
 - avoid rediscovering the same jobs and repeatedly contacting the same company;
 - reject roles that do not fit the user's demonstrated experience or location eligibility;
@@ -25,7 +25,7 @@ Finding suitable AI roles and writing genuinely specific outreach is repetitive 
 
 ## Users
 
-- Primary user: one job seeker pursuing AI-related roles.
+- Primary user: one job seeker pursuing AI-related and full-stack engineering roles.
 - Email recipients: founders, co-founders, CTOs, engineering leaders, recruiters, and hiring managers contacted at professional addresses.
 - Companies: organizations whose public job and company information is researched and stored.
 
@@ -51,7 +51,7 @@ Finding suitable AI roles and writing genuinely specific outreach is repetitive 
 
 1. The user opens Codex CLI in the repository and invokes the documented preparation workflow.
 2. Codex reads the confirmed resume profile and prior database state.
-3. Codex searches legally accessible sources for AI-related jobs posted within the previous seven days.
+3. Codex searches legally accessible sources for AI and full-stack engineering jobs posted within the configured freshness window (15 days by default).
 4. Codex normalizes and deduplicates jobs and companies before doing expensive research.
 5. Codex evaluates role fit and retains no more than 20 distinct eligible companies.
 6. For each retained company, Codex selects the strongest matching role, researches the company, identifies the appropriate contact type, and finds a professional email.
@@ -64,7 +64,7 @@ Finding suitable AI roles and writing genuinely specific outreach is repetitive 
 1. The user reviews each opportunity, source, fit explanation, contact, verification evidence, subject, body, and attachment.
 2. The user may edit, approve, reject, or defer a draft.
 3. Approval records the exact recipient, subject, body, resume version, and timestamp.
-4. The user initiates `Send approved batch`; no scheduled or background send exists in the MVP.
+4. The user initiates `Send approved batch` in the dashboard or explicitly runs the terminal send command; no scheduled or background send exists in the MVP.
 5. A batch contains at most 20 approved drafts and sends sequentially with conservative pacing.
 6. Success or failure is recorded per message. A partial failure must not resend successful messages.
 
@@ -88,10 +88,11 @@ Finding suitable AI roles and writing genuinely specific outreach is repetitive 
 
 - FR-5: A manual Codex run shall process no more than 20 distinct eligible companies.
 - FR-6: Discovery shall cover legally accessible official career pages and other accessible job sources, prioritizing the official job posting as canonical.
-- FR-7: The default freshness window shall be seven days and shall be configurable.
-- FR-8: Included role families shall cover AI Engineer, Machine Learning Engineer, Applied AI Engineer, Generative AI/LLM Engineer, Agentic AI Engineer, NLP Engineer, Computer Vision Engineer, AI Research Engineer, MLOps/ML Platform Engineer, and closely related roles when resume evidence supports the fit.
+- FR-7: The default freshness window shall be fifteen days and shall be configurable through `JOB_FRESHNESS_DAYS`.
+- FR-8: Included AI role families shall cover AI Engineer, Machine Learning Engineer, Applied AI Engineer, Generative AI/LLM Engineer, Agentic AI Engineer, NLP Engineer, Computer Vision Engineer, AI Research Engineer, MLOps/ML Platform Engineer, and closely related roles when resume evidence supports the fit.
+- FR-61: The system shall also support a distinct `full_stack_engineer` role family. Full-stack candidates shall be scored against demonstrated full-stack requirements and the confirmed resume using the existing fit rubric and shall pass the same freshness, location, pay, evidence, contact-verification, deduplication, review, attachment, approval, and send safeguards as AI candidates. Full-stack roles shall not be relabeled as AI roles, and unknown role families shall remain ineligible.
 - FR-9: Seniority shall be inferred from the confirmed resume profile; clearly over-senior roles shall be rejected with a reason.
-- FR-10: Remote roles may be worldwide. Onsite or hybrid roles outside the user's home-work eligibility shall require explicit relocation or visa-sponsorship evidence.
+- FR-10: Roles in any city within India may be remote, hybrid, or onsite. Roles outside India require explicit work-authorization, relocation, or sponsorship evidence.
 - FR-11: Unpaid, deceptive, unrelated, closed, or unconfirmed listings shall be excluded.
 - FR-12: The system shall store rejected candidates and machine-readable rejection reasons.
 
@@ -137,7 +138,7 @@ Finding suitable AI roles and writing genuinely specific outreach is repetitive 
 
 - FR-39: The local application shall provide setup, opportunities, review queue, outreach history, suppressions, and system-status views.
 - FR-40: A review item shall show role and company sources, score breakdown, fit/gap analysis, company research, contact role, address, verification evidence, subject, body, links, and resume version.
-- FR-41: The user shall be able to edit, approve, reject, defer, and bulk-select only individually reviewed sendable drafts.
+- FR-41: The user shall be able to edit, approve, reject, defer, and bulk-select only individually reviewed sendable drafts through the dashboard or explicit terminal commands.
 - FR-42: Approval shall be impossible unless the address is verified, required sources exist, evidence checks pass, and a resume version is attached.
 - FR-43: Changing recipient, subject, body, or resume after approval shall invalidate approval.
 - FR-44: The dashboard shall bind only to `127.0.0.1` by default and require no login in the MVP.
@@ -242,7 +243,7 @@ The implementation may consolidate tables when constraints and auditability rema
 - AC-13: A contact whose state is not `verified` cannot be approved or sent.
 - AC-14: A guessed pattern, unsupported catch-all result, or absent/stale verification cannot pass the send gate.
 - AC-15: Editing an approved recipient, subject, body, or resume invalidates approval.
-- AC-16: Without explicit current approval, neither CLI import nor dashboard endpoints can create a Gmail attempt.
+- AC-16: Without explicit current approval, neither CLI import/approval commands nor dashboard endpoints can create a Gmail attempt.
 - AC-17: A user-triggered batch sends at most 20 approved messages sequentially and records each result.
 - AC-18: Repeating a send request with the same idempotency key does not resend a successful message.
 - AC-19: An ambiguous Gmail outcome becomes `delivery_unknown` and is not retried automatically.

@@ -1,0 +1,13 @@
+{
+  "task": "RUN-3",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "176c7925-d77a-41b8-9b7c-0ae0faaa2a52",
+  "human": "Rishik Kumar",
+  "reason": "User explicitly stated that they reviewed and approve all four current RUN-3 drafts and authorized sending them.",
+  "observed_at": "2026-10-10T12:28:08.925Z",
+  "source_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "config_hash": "549585a565cefd26e4bd6bec26c2e79004b97f95e1c54d4e89f399fa4538e335",
+  "reviewed_proofs": "7bd259cd6e19c02c714fe5a3fb711d0fb5d4e33ba5c7dbe74dcdfa152d0eaab0",
+  "hash": "91afdd4a97518360f2b0eabee4a851a411446ea861cfae8a3f8c52d6886c359b"
+}

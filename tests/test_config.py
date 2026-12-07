@@ -37,3 +37,14 @@ def test_public_dashboard_bind_is_rejected() -> None:
 def test_database_configuration_is_required() -> None:
     with pytest.raises(ValidationError, match="database_url"):
         Settings(_env_file=None)
+
+
+def test_job_freshness_defaults_to_fifteen_days_and_is_configurable() -> None:
+    settings = Settings(
+        database_url="sqlite+pysqlite:///:memory:",
+        job_freshness_days=21,
+    )
+    assert Settings(
+        database_url="sqlite+pysqlite:///:memory:"
+    ).job_freshness_days == 15
+    assert settings.job_freshness_days == 21

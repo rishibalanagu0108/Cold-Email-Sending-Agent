@@ -1,14 +1,234 @@
 {
   "schemaVersion": 2,
   "project": "ai-job-outreach",
-  "revision": "a223d2b6ead3457ae069fb0fa5688a8eadfe1a71",
-  "sourceHash": "fb4a426e8b683ebb38e956ea2c672bb12201d53b3247e072b4f5cb345fb68a8f",
+  "revision": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+  "sourceHash": "062b074bc784b38df869330b639581756772fddfee1d6681fe8fa97ab3620363",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
     "confidenceScale": "0..1"
   },
   "nodes": [
+    {
+      "id": "file:.local/build_acadza_bundle.py",
+      "type": "file",
+      "label": ".local/build_acadza_bundle.py",
+      "path": ".local/build_acadza_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "111501049687a83f5e1a8c3fd9ea5fa04376d33ba2bd0e3b067f2f5c05bed68f"
+    },
+    {
+      "id": "file:.local/build_raushang4_bundle.py",
+      "type": "file",
+      "label": ".local/build_raushang4_bundle.py",
+      "path": ".local/build_raushang4_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "906f41e3d5f80f992cd5812133fd61436b225a76aa67714f20ea8f6b1458371a"
+    },
+    {
+      "id": "file:.local/build_run10_bundle.py",
+      "type": "file",
+      "label": ".local/build_run10_bundle.py",
+      "path": ".local/build_run10_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "a4308cfcc95ff441c8bf8dbce9523222ee0169230e0586481841a86c541c47e3"
+    },
+    {
+      "id": "file:.local/build_run11_bundle.py",
+      "type": "file",
+      "label": ".local/build_run11_bundle.py",
+      "path": ".local/build_run11_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "f28a78c8d3b1c0cac505abfb0c174ad0a0b8b4ad7a08f2b905a7af48ea60e68e"
+    },
+    {
+      "id": "file:.local/build_run13_bundle.py",
+      "type": "file",
+      "label": ".local/build_run13_bundle.py",
+      "path": ".local/build_run13_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "3c9046c87afc83a394e5df9e6dc2e032a558644adaac124b39aa95014bb91d39"
+    },
+    {
+      "id": "file:.local/build_run14_bundle.py",
+      "type": "file",
+      "label": ".local/build_run14_bundle.py",
+      "path": ".local/build_run14_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "1fccbfa11d339026c699ffcb7cf0c8109b77d3ec7199f42cb97feeb64447efa2"
+    },
+    {
+      "id": "file:.local/build_run15_bundle.py",
+      "type": "file",
+      "label": ".local/build_run15_bundle.py",
+      "path": ".local/build_run15_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "9739467f3d46c8fb929daaac08ec3d9c8080a30d78e059fcf844f617d179b201"
+    },
+    {
+      "id": "file:.local/build_run16_bundle.py",
+      "type": "file",
+      "label": ".local/build_run16_bundle.py",
+      "path": ".local/build_run16_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "d6ba2ae1776f7a359924d3021c4d89b5973c098770e1ce07157913785453514a"
+    },
+    {
+      "id": "file:.local/build_run17_bundle.py",
+      "type": "file",
+      "label": ".local/build_run17_bundle.py",
+      "path": ".local/build_run17_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "74c2ad901e8259418b6de36addbf4c317c4bed8fb9474748ebc097fd2294de02"
+    },
+    {
+      "id": "file:.local/build_run18_bundle.py",
+      "type": "file",
+      "label": ".local/build_run18_bundle.py",
+      "path": ".local/build_run18_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "dce067b2024dee8d4bc8e437b216dfa707325f3562e82898e73e5bc210fd4a8d"
+    },
+    {
+      "id": "file:.local/build_run20_bundle.py",
+      "type": "file",
+      "label": ".local/build_run20_bundle.py",
+      "path": ".local/build_run20_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "84e32d18c50bc9d44a1dcf89b055386728d0b759809a8fdc62edf064ff2f3e76"
+    },
+    {
+      "id": "file:.local/build_run5_bundle.py",
+      "type": "file",
+      "label": ".local/build_run5_bundle.py",
+      "path": ".local/build_run5_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "a375dcfcf62eadb7241dfd3f816bcf21c62eb1c7cc6626e6db7b067e50016d48"
+    },
+    {
+      "id": "file:.local/build_run6_bundle.py",
+      "type": "file",
+      "label": ".local/build_run6_bundle.py",
+      "path": ".local/build_run6_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "74448fff13c395b73c5537ef83dde14c3870c99961ddbfa42572937f2f6773f9"
+    },
+    {
+      "id": "file:.local/build_run8_bundle.py",
+      "type": "file",
+      "label": ".local/build_run8_bundle.py",
+      "path": ".local/build_run8_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "5256887a1c8cbe0db9e5f0efac54f1cf04d28abd6580ebfe1f166e8aa1f6a01f"
+    },
+    {
+      "id": "file:.local/build_run9_bundle.py",
+      "type": "file",
+      "label": ".local/build_run9_bundle.py",
+      "path": ".local/build_run9_bundle.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "e9f6eb8edd3e6bddf105d21db34ce1f17c8c47709f7a13ed8057cb6e31cc6f97"
+    },
+    {
+      "id": "file:.local/build_startup_queue.py",
+      "type": "file",
+      "label": ".local/build_startup_queue.py",
+      "path": ".local/build_startup_queue.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "6dcf6086f51f74e51c62f4ad19d64591804a87a0ca71958acfce757a532de207"
+    },
+    {
+      "id": "file:.local/build-ai-next-batch.py",
+      "type": "file",
+      "label": ".local/build-ai-next-batch.py",
+      "path": ".local/build-ai-next-batch.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "e34b0811f45bebb3353edc38a37b71872fe5b6f5063088a4ac152e2063c65825"
+    },
+    {
+      "id": "file:.local/build-ai-remaining.py",
+      "type": "file",
+      "label": ".local/build-ai-remaining.py",
+      "path": ".local/build-ai-remaining.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "68c036bfc2f4913702caa80df3ce9ef151cdafccbdc47d1d35764e8df40f17b1"
+    },
+    {
+      "id": "file:.local/build-fullstack-next.py",
+      "type": "file",
+      "label": ".local/build-fullstack-next.py",
+      "path": ".local/build-fullstack-next.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "1016e7fdb6583d2e7ff43578b7ba64f20942c92bc23ab99791914643bf7efe7a"
+    },
+    {
+      "id": "file:.local/send_acadza.py",
+      "type": "file",
+      "label": ".local/send_acadza.py",
+      "path": ".local/send_acadza.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "ed29f9359d76401bd6635b5afe04b459a7584f7723e18e041f63d09bef31b7a3"
+    },
+    {
+      "id": "file:.local/send_raushang4.py",
+      "type": "file",
+      "label": ".local/send_raushang4.py",
+      "path": ".local/send_raushang4.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "74802d49b98dd8d161f58ca04062eb3a240f3c3f459e1f0df2e749ecac019e34"
+    },
+    {
+      "id": "file:.local/send_run13.py",
+      "type": "file",
+      "label": ".local/send_run13.py",
+      "path": ".local/send_run13.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "3cbe93c4992695d8d24c6d79010fd5f0cae800f00a65ab7d3c5935fa6c0b7e0d"
+    },
     {
       "id": "file:migrations/env.py",
       "type": "file",
@@ -67,7 +287,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "5ce16b0cdd0bfa7506db6ee80837c7ce5261b444a6953d4c02178ae79d2e1fb1"
+      "contentHash": "fcd9d43f6dc0097d1ba3c37a22862b6a649894eb3df39690a6cd227b8af8544b"
     },
     {
       "id": "file:src/outreach/bundles.py",
@@ -77,7 +297,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "47a9e0752fe99ed1fe67a30669c97b20a8b9514bf5f8c32496b3b7afd2fc72d7"
+      "contentHash": "b0eb35b240876ff262900244f67d5e77dedd24b3192ef91849cbe497b932db27"
     },
     {
       "id": "file:src/outreach/config.py",
@@ -87,7 +307,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "3890027459e467fcfef7804de0c405dfd196dc42409d97877c227bdd2345be64"
+      "contentHash": "1a419d38b32e643052dcc35fa5ee5e9802695b0fb32588be3c4d02020284e375"
     },
     {
       "id": "file:src/outreach/contacts.py",
@@ -97,7 +317,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "2c0778fba2347c11cec536c3c93b64010cc5aaebcb670f657b124fbe5f65ab7f"
+      "contentHash": "51664436f78df369544476b649a982c1331fc2a9f52f4cf66741ca915fa090de"
     },
     {
       "id": "file:src/outreach/context.py",
@@ -177,7 +397,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "9a5a5e21d94790acad73811951c950b105ac3090c577ed3bb5d60329346393ee"
+      "contentHash": "c532b6f624aff8260769c790a3302bf2f0902949ec9257e5ac308c4e1c7da134"
     },
     {
       "id": "file:src/outreach/models.py",
@@ -307,7 +527,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "2f8c9d24b38e6d28469cdb4ed5c0d009fed54b426fd4a828a10cff9fdb2de0b9"
+      "contentHash": "112c5d802382291344f866d8d19bceed0efd431e830f95b5dbbb12bada733e0b"
     },
     {
       "id": "file:tests/test_contacts.py",
@@ -317,7 +537,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "0e7d92955a2eb0ef67ff57e6a37204bc42ab3dcf19fc7e6fab284bbd054c3f7d"
+      "contentHash": "b1dffac75197596427c028a1232a30b3bfc4936bb19f95ba70d2ca7291898db8"
     },
     {
       "id": "file:tests/test_dashboard.py",
@@ -377,7 +597,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "83d65492cb4ac0a612dfab390c3374b9d90393de5b2886b9361aa5c8738bc47f"
+      "contentHash": "5432d57d4bb796010ef2ddf33b281c53f2137717eae429298f632b837f6b0daa"
     },
     {
       "id": "file:tests/test_profile.py",
@@ -428,6 +648,16 @@
       "confidence": 1,
       "extractor": "filesystem",
       "contentHash": "3aeddfde02bd95b160ce09f9ec67c460e1d10cad0b53d18ca84955d6a8f83cdd"
+    },
+    {
+      "id": "file:tests/test_terminal_cli.py",
+      "type": "file",
+      "label": "tests/test_terminal_cli.py",
+      "path": "tests/test_terminal_cli.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "256c8c11443368a59918fee75fe243d8d76c410e8b7130e072a6ed48f23866af"
     },
     {
       "id": "file:tests/test_verification.py",
@@ -510,6 +740,15 @@
       "confidence": 0.85,
       "extractor": "import",
       "contentHash": "ce265cbb0e17f30ce8f64d0c3b4759e5037223254b55a5e5021a60cd8d0312e3"
+    },
+    {
+      "id": "package:pypi:outreach.__main__",
+      "type": "package",
+      "label": "outreach.__main__",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "ee470ee4b887ad2ae23f6c43732f08f192bbed747d08a34dd68b7db494cd0649"
     },
     {
       "id": "package:pypi:outreach.bundles",
@@ -881,6 +1120,15 @@
       "contentHash": "7e94b3e53ed926a0862ab420950da1727eead16cbd6a34908b9d475846791a02"
     },
     {
+      "id": "runtime:python:runpy",
+      "type": "runtime",
+      "label": "runpy",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "98ad37eb40f1bd30f5793c5ecfbe21ee70e2c9dae46f9efd93a554fd910b9a9d"
+    },
+    {
       "id": "runtime:python:smtplib",
       "type": "runtime",
       "label": "smtplib",
@@ -951,6 +1199,186 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "6669c9e7a67c8b11dbd583e6bafa963dd54a301236cadf75f7c404980ee01683"
+    },
+    {
+      "id": "symbol:.local/build_raushang4_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_raushang4_bundle.py",
+      "line": 13,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_raushang4_bundle.py#function:claims",
+      "type": "symbol",
+      "kind": "function",
+      "name": "claims",
+      "label": "claims",
+      "path": ".local/build_raushang4_bundle.py",
+      "line": 58,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3c5ebcd6040e767679f8277642fb8578ba99964d36ab2eb60141ceb790335d4c"
+    },
+    {
+      "id": "symbol:.local/build_run10_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run10_bundle.py",
+      "line": 36,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run11_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run11_bundle.py",
+      "line": 36,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run13_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run13_bundle.py",
+      "line": 36,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run14_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run14_bundle.py",
+      "line": 38,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run15_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run15_bundle.py",
+      "line": 51,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run16_bundle.py#function:make_candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "make_candidate",
+      "label": "make_candidate",
+      "path": ".local/build_run16_bundle.py",
+      "line": 14,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7758727f277d9d608adad3a04cf6121b03ac28f934fea5ae0d209b699b52b7e9"
+    },
+    {
+      "id": "symbol:.local/build_run5_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run5_bundle.py",
+      "line": 34,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_run9_bundle.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_run9_bundle.py",
+      "line": 37,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build_startup_queue.py#function:candidate",
+      "type": "symbol",
+      "kind": "function",
+      "name": "candidate",
+      "label": "candidate",
+      "path": ".local/build_startup_queue.py",
+      "line": 11,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "60ff3f37f3c8f5ecf3f4585ac6b9d4863d03086226217286498951f81e3d5bfa"
+    },
+    {
+      "id": "symbol:.local/build-ai-next-batch.py#function:make",
+      "type": "symbol",
+      "kind": "function",
+      "name": "make",
+      "label": "make",
+      "path": ".local/build-ai-next-batch.py",
+      "line": 8,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e37689415c13e0e420158ead15de68924cd477f35cd09ddb0f45a02660384d72"
+    },
+    {
+      "id": "symbol:.local/build-ai-remaining.py#function:make",
+      "type": "symbol",
+      "kind": "function",
+      "name": "make",
+      "label": "make",
+      "path": ".local/build-ai-remaining.py",
+      "line": 8,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e37689415c13e0e420158ead15de68924cd477f35cd09ddb0f45a02660384d72"
+    },
+    {
+      "id": "symbol:.local/build-fullstack-next.py#function:make",
+      "type": "symbol",
+      "kind": "function",
+      "name": "make",
+      "label": "make",
+      "path": ".local/build-fullstack-next.py",
+      "line": 8,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e37689415c13e0e420158ead15de68924cd477f35cd09ddb0f45a02660384d72"
+    },
+    {
+      "id": "symbol:.local/send_run13.py#function:paced_sleep",
+      "type": "symbol",
+      "kind": "function",
+      "name": "paced_sleep",
+      "label": "paced_sleep",
+      "path": ".local/send_run13.py",
+      "line": 48,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "19e016c4a01496f3d47614fd3fe53d7106860ab7ac3626482c4f461c3c1f0baa"
     },
     {
       "id": "symbol:migrations/env.py#function:run_migrations_offline",
@@ -1031,7 +1459,7 @@
       "name": "build_parser",
       "label": "build_parser",
       "path": "src/outreach/__main__.py",
-      "line": 19,
+      "line": 24,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "25997e54b5517b60c920a4217b61fe55ebc4636930f07a3e80ba211277c8f136"
@@ -1043,7 +1471,7 @@
       "name": "main",
       "label": "main",
       "path": "src/outreach/__main__.py",
-      "line": 42,
+      "line": 59,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
@@ -1055,7 +1483,7 @@
       "name": "CandidateInput",
       "label": "CandidateInput",
       "path": "src/outreach/bundles.py",
-      "line": 101,
+      "line": 102,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "e06eb67bce9251ef10679c438b243e512efa9c7f4085861a3ba19c2ca8ae4b41"
@@ -1067,7 +1495,7 @@
       "name": "ContactInput",
       "label": "ContactInput",
       "path": "src/outreach/bundles.py",
-      "line": 74,
+      "line": 75,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d1afc3f107d6da28c42c0bbb942628a528e9f9d4a17ea6059353343880019482"
@@ -1079,7 +1507,7 @@
       "name": "DraftClaimInput",
       "label": "DraftClaimInput",
       "path": "src/outreach/bundles.py",
-      "line": 84,
+      "line": 85,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "a7a2b993a718b9f216454db56b7cace1ec69ac60bc6531b9f4491d34c10ecf68"
@@ -1091,7 +1519,7 @@
       "name": "DraftInput",
       "label": "DraftInput",
       "path": "src/outreach/bundles.py",
-      "line": 89,
+      "line": 90,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "18a27cdcec2df3fe3c92271725be87ac111c7766bb3b18d0120cc7063e33c9a6"
@@ -1103,7 +1531,7 @@
       "name": "EvidenceInput",
       "label": "EvidenceInput",
       "path": "src/outreach/bundles.py",
-      "line": 45,
+      "line": 46,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "08f68e61109ac932c28e36ea225980f82dd6229bde5ba313a4ab82ca55c311f5"
@@ -1115,7 +1543,7 @@
       "name": "ImportResult",
       "label": "ImportResult",
       "path": "src/outreach/bundles.py",
-      "line": 199,
+      "line": 203,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "90d5c24e5a68e784797bc16a5fe094c8c0a007d278a790f6253423e3f6780acc"
@@ -1127,7 +1555,7 @@
       "name": "PreparationBundle",
       "label": "PreparationBundle",
       "path": "src/outreach/bundles.py",
-      "line": 174,
+      "line": 175,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d5211f7357629a3b7b46b5aeaa42d13a7f4a4ec813f69a8dc5acdb601630efdc"
@@ -1139,7 +1567,7 @@
       "name": "ScoreInput",
       "label": "ScoreInput",
       "path": "src/outreach/bundles.py",
-      "line": 33,
+      "line": 34,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "94e41cefc28d25d74070346903e26e322f1cbbdddaeb09d53f13a5d3c51e3424"
@@ -1151,7 +1579,7 @@
       "name": "StrictModel",
       "label": "StrictModel",
       "path": "src/outreach/bundles.py",
-      "line": 29,
+      "line": 30,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "a00ba5f034e2c91deba94ea4505280d649e53154bc25ff7eb850860e322c8cd2"
@@ -1163,7 +1591,7 @@
       "name": "VerificationInput",
       "label": "VerificationInput",
       "path": "src/outreach/bundles.py",
-      "line": 62,
+      "line": 63,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "8098af51e9e59f5f8566cbb0706617f62b37e9dc7e8285ac5c58d6d27556d6bd"
@@ -1175,7 +1603,7 @@
       "name": "_aware",
       "label": "_aware",
       "path": "src/outreach/bundles.py",
-      "line": 355,
+      "line": 359,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "971602a7cd306358ab1d324781bc30add4366c2e0c2e8ae6dc7e0e45028523e1"
@@ -1187,7 +1615,7 @@
       "name": "CandidateInput.eligibility_is_supported",
       "label": "CandidateInput.eligibility_is_supported",
       "path": "src/outreach/bundles.py",
-      "line": 126,
+      "line": 127,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "0bea57abba1e1f3ef1872607d33e75e2d76b86c884a4f8d2591fb7016972af0f"
@@ -1199,7 +1627,7 @@
       "name": "DraftInput.valid_length",
       "label": "DraftInput.valid_length",
       "path": "src/outreach/bundles.py",
-      "line": 96,
+      "line": 97,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "07dad5e34a8f8c17a6183a598ee7dbdc92c383779fd99570b2c0ab9ff388031c"
@@ -1211,7 +1639,7 @@
       "name": "EvidenceInput.external_evidence_has_source",
       "label": "EvidenceInput.external_evidence_has_source",
       "path": "src/outreach/bundles.py",
-      "line": 54,
+      "line": 55,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "3eaa6e4a9767cfede1c4a294165552c91215484a9fe772a14b97c7094d31d352"
@@ -1223,7 +1651,7 @@
       "name": "import_bundle",
       "label": "import_bundle",
       "path": "src/outreach/bundles.py",
-      "line": 215,
+      "line": 219,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "167eba515c7c78603379dd7e353a0bb723e44164eda9b649bec5dd213b4a17bd"
@@ -1235,7 +1663,7 @@
       "name": "load_bundle",
       "label": "load_bundle",
       "path": "src/outreach/bundles.py",
-      "line": 207,
+      "line": 211,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "18b4e91d99e5f2c0fbd030f5092a087b7289588b2b3759d8b88ea910f9aab869"
@@ -1247,7 +1675,7 @@
       "name": "PreparationBundle.validate_batch",
       "label": "PreparationBundle.validate_batch",
       "path": "src/outreach/bundles.py",
-      "line": 182,
+      "line": 183,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "fbfb2bf2305a65dd2e1ed772d105f62b2159a8a213a3d9c379e515f3c3afb8eb"
@@ -1259,7 +1687,7 @@
       "name": "ScoreInput.total",
       "label": "ScoreInput.total",
       "path": "src/outreach/bundles.py",
-      "line": 41,
+      "line": 42,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "16caa2dbd7d7fa12967e2da61fb03fd625883745bbadfdb857589c83ef88a8ba"
@@ -1283,7 +1711,7 @@
       "name": "get_settings",
       "label": "get_settings",
       "path": "src/outreach/config.py",
-      "line": 43,
+      "line": 44,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "46a55078cf5778a5f5c835545a458f206fc76a10e582075cecf7f6b22cbe62bf"
@@ -1295,7 +1723,7 @@
       "name": "Settings.local_host_only",
       "label": "Settings.local_host_only",
       "path": "src/outreach/config.py",
-      "line": 36,
+      "line": 37,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d066a8351e322402aa762a80e809a5817536c6a77b7e3f8f57322d8ee4c162c7"
@@ -1307,7 +1735,7 @@
       "name": "Settings.use_psycopg_driver",
       "label": "Settings.use_psycopg_driver",
       "path": "src/outreach/config.py",
-      "line": 25,
+      "line": 26,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "9ff72deefd277cba9c2f0c6826f5f61976a8d0e4126794f2791bc401c51fe2cf"
@@ -1319,7 +1747,7 @@
       "name": "ContactInput",
       "label": "ContactInput",
       "path": "src/outreach/contacts.py",
-      "line": 36,
+      "line": 41,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d1afc3f107d6da28c42c0bbb942628a528e9f9d4a17ea6059353343880019482"
@@ -1331,7 +1759,7 @@
       "name": "contact_role_matches",
       "label": "contact_role_matches",
       "path": "src/outreach/contacts.py",
-      "line": 44,
+      "line": 49,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "e4c21d8d9bde8722af0a63d32abf76a01dc29a1e5133a6559963dfdd236aed50"
@@ -1343,7 +1771,7 @@
       "name": "store_verified_contact",
       "label": "store_verified_contact",
       "path": "src/outreach/contacts.py",
-      "line": 52,
+      "line": 59,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "a79d26c2c94c6b024d7c00d35005e3580c41191d1035ceda0cc50af4328c8b6a"
@@ -2837,6 +3265,18 @@
       "contentHash": "4ba4f7cd9b44617b86a1a0191ce70f249e8e5aec47f2f209578e2e0d209443ca"
     },
     {
+      "id": "symbol:tests/test_config.py#function:test_job_freshness_defaults_to_fifteen_days_and_is_configurable",
+      "type": "symbol",
+      "kind": "function",
+      "name": "test_job_freshness_defaults_to_fifteen_days_and_is_configurable",
+      "label": "test_job_freshness_defaults_to_fifteen_days_and_is_configurable",
+      "path": "tests/test_config.py",
+      "line": 42,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "9a7b3fdfbc04f00ad461c68566c4d47a7df3a5d46ab39fddf9961e909da123b8"
+    },
+    {
       "id": "symbol:tests/test_config.py#function:test_neon_url_requires_tls_and_uses_psycopg",
       "type": "symbol",
       "kind": "function",
@@ -2867,7 +3307,7 @@
       "name": "test_bundle_import_persists_only_verified_contact",
       "label": "test_bundle_import_persists_only_verified_contact",
       "path": "tests/test_contacts.py",
-      "line": 65,
+      "line": 70,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "461ae49cd9cd7cfc3ba3988c1b7ed6ca51e34c8255d601c64c2bb5c0cf8bf438"
@@ -2879,7 +3319,7 @@
       "name": "test_contact_role_follows_company_stage",
       "label": "test_contact_role_follows_company_stage",
       "path": "tests/test_contacts.py",
-      "line": 28,
+      "line": 33,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "103b623a07e461c7140c71222c5fbd63acf1af88ab14549cc361231c9e8809d1"
@@ -2891,7 +3331,7 @@
       "name": "test_store_verified_professional_contact",
       "label": "test_store_verified_professional_contact",
       "path": "tests/test_contacts.py",
-      "line": 32,
+      "line": 37,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "464249c65903835b5108a5ad2bea88dd357b8e9b0ca9b3de40d507eb404aaee5"
@@ -2903,7 +3343,7 @@
       "name": "test_wrong_stage_contact_rolls_back_import",
       "label": "test_wrong_stage_contact_rolls_back_import",
       "path": "tests/test_contacts.py",
-      "line": 82,
+      "line": 87,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "36a507328b57eb11955295226e165278d8ef80f6549684b6c626b7d156d764e8"
@@ -3521,6 +3961,18 @@
       "contentHash": "8e6dde3ee5dbbabc465e07f890bee061c5714e616bbd855671eaadc0f92c6324"
     },
     {
+      "id": "symbol:tests/test_terminal_cli.py#function:test_terminal_approval_and_send_commands_parse",
+      "type": "symbol",
+      "kind": "function",
+      "name": "test_terminal_approval_and_send_commands_parse",
+      "label": "test_terminal_approval_and_send_commands_parse",
+      "path": "tests/test_terminal_cli.py",
+      "line": 4,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "adf3154b9b9f259448341d8c3c7d9d339062c8f1345a3b0d1d136567d810df65"
+    },
+    {
       "id": "symbol:tests/test_verification.py#function:_official",
       "type": "symbol",
       "kind": "function",
@@ -3582,6 +4034,15 @@
     }
   ],
   "edges": [
+    {
+      "type": "calls",
+      "source": "symbol:.local/build_raushang4_bundle.py#function:candidate",
+      "target": "symbol:.local/build_raushang4_bundle.py#function:claims",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
     {
       "type": "calls",
       "source": "symbol:src/outreach/__main__.py#function:main",
@@ -3654,10 +4115,47 @@
     {
       "type": "calls",
       "source": "symbol:src/outreach/__main__.py#function:main",
+      "target": "symbol:src/outreach/drafts.py#function:approve_draft",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/drafts.py#function:approve_draft"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/outreach/__main__.py#function:main",
       "target": "symbol:src/outreach/local_files.py#function:write_private_text",
       "tier": "ambiguous",
       "candidates": [
         "symbol:src/outreach/local_files.py#function:write_private_text"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/outreach/__main__.py#function:main",
+      "target": "symbol:src/outreach/mail.py#function:GmailSMTPTransport.from_settings",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/mail.py#function:GmailSMTPTransport.from_settings",
+        "symbol:src/outreach/replies.py#function:GmailIMAPReader.from_settings"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/outreach/__main__.py#function:main",
+      "target": "symbol:src/outreach/mail.py#function:send_approved_batch",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/mail.py#function:send_approved_batch"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -3859,6 +4357,18 @@
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/outreach/bundles.py#function:PreparationBundle.validate_batch",
+      "target": "symbol:src/outreach/config.py#function:get_settings",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/config.py#function:get_settings"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
       "extractor": "python-stdlib-ast-calls"
     },
     {
@@ -5179,6 +5689,18 @@
     },
     {
       "type": "calls",
+      "source": "symbol:tests/test_config.py#function:test_job_freshness_defaults_to_fifteen_days_and_is_configurable",
+      "target": "symbol:src/outreach/config.py#class:Settings",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/config.py#class:Settings"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:tests/test_config.py#function:test_neon_url_requires_tls_and_uses_psycopg",
       "target": "symbol:src/outreach/config.py#class:Settings",
       "tier": "ambiguous",
@@ -6377,6 +6899,18 @@
     },
     {
       "type": "calls",
+      "source": "symbol:tests/test_terminal_cli.py#function:test_terminal_approval_and_send_commands_parse",
+      "target": "symbol:src/outreach/__main__.py#function:build_parser",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/outreach/__main__.py#function:build_parser"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:tests/test_verification.py#function:_official",
       "target": "symbol:src/outreach/verification.py#class:VerificationEvidence",
       "tier": "ambiguous",
@@ -6485,6 +7019,141 @@
     },
     {
       "type": "defines",
+      "source": "file:.local/build_raushang4_bundle.py",
+      "target": "symbol:.local/build_raushang4_bundle.py#function:candidate",
+      "line": 13,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_raushang4_bundle.py",
+      "target": "symbol:.local/build_raushang4_bundle.py#function:claims",
+      "line": 58,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run10_bundle.py",
+      "target": "symbol:.local/build_run10_bundle.py#function:candidate",
+      "line": 36,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run11_bundle.py",
+      "target": "symbol:.local/build_run11_bundle.py#function:candidate",
+      "line": 36,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run13_bundle.py",
+      "target": "symbol:.local/build_run13_bundle.py#function:candidate",
+      "line": 36,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run14_bundle.py",
+      "target": "symbol:.local/build_run14_bundle.py#function:candidate",
+      "line": 38,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run15_bundle.py",
+      "target": "symbol:.local/build_run15_bundle.py#function:candidate",
+      "line": 51,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run16_bundle.py",
+      "target": "symbol:.local/build_run16_bundle.py#function:make_candidate",
+      "line": 14,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run5_bundle.py",
+      "target": "symbol:.local/build_run5_bundle.py#function:candidate",
+      "line": 34,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_run9_bundle.py",
+      "target": "symbol:.local/build_run9_bundle.py#function:candidate",
+      "line": 37,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build_startup_queue.py",
+      "target": "symbol:.local/build_startup_queue.py#function:candidate",
+      "line": 11,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build-ai-next-batch.py",
+      "target": "symbol:.local/build-ai-next-batch.py#function:make",
+      "line": 8,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build-ai-remaining.py",
+      "target": "symbol:.local/build-ai-remaining.py#function:make",
+      "line": 8,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/build-fullstack-next.py",
+      "target": "symbol:.local/build-fullstack-next.py#function:make",
+      "line": 8,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:.local/send_run13.py",
+      "target": "symbol:.local/send_run13.py#function:paced_sleep",
+      "line": 48,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:migrations/env.py",
       "target": "symbol:migrations/env.py#function:run_migrations_offline",
       "line": 32,
@@ -6541,7 +7210,7 @@
       "type": "defines",
       "source": "file:src/outreach/__main__.py",
       "target": "symbol:src/outreach/__main__.py#function:build_parser",
-      "line": 19,
+      "line": 24,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6550,7 +7219,7 @@
       "type": "defines",
       "source": "file:src/outreach/__main__.py",
       "target": "symbol:src/outreach/__main__.py#function:main",
-      "line": 42,
+      "line": 59,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6559,7 +7228,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:CandidateInput",
-      "line": 101,
+      "line": 102,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6568,7 +7237,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:ContactInput",
-      "line": 74,
+      "line": 75,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6577,7 +7246,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:DraftClaimInput",
-      "line": 84,
+      "line": 85,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6586,7 +7255,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:DraftInput",
-      "line": 89,
+      "line": 90,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6595,7 +7264,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:EvidenceInput",
-      "line": 45,
+      "line": 46,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6604,7 +7273,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:ImportResult",
-      "line": 199,
+      "line": 203,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6613,7 +7282,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:PreparationBundle",
-      "line": 174,
+      "line": 175,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6622,7 +7291,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:ScoreInput",
-      "line": 33,
+      "line": 34,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6631,7 +7300,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:StrictModel",
-      "line": 29,
+      "line": 30,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6640,7 +7309,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#class:VerificationInput",
-      "line": 62,
+      "line": 63,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6649,7 +7318,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:_aware",
-      "line": 355,
+      "line": 359,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6658,7 +7327,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:CandidateInput.eligibility_is_supported",
-      "line": 126,
+      "line": 127,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6667,7 +7336,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:DraftInput.valid_length",
-      "line": 96,
+      "line": 97,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6676,7 +7345,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:EvidenceInput.external_evidence_has_source",
-      "line": 54,
+      "line": 55,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6685,7 +7354,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:import_bundle",
-      "line": 215,
+      "line": 219,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6694,7 +7363,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:load_bundle",
-      "line": 207,
+      "line": 211,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6703,7 +7372,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:PreparationBundle.validate_batch",
-      "line": 182,
+      "line": 183,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6712,7 +7381,7 @@
       "type": "defines",
       "source": "file:src/outreach/bundles.py",
       "target": "symbol:src/outreach/bundles.py#function:ScoreInput.total",
-      "line": 41,
+      "line": 42,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6730,7 +7399,7 @@
       "type": "defines",
       "source": "file:src/outreach/config.py",
       "target": "symbol:src/outreach/config.py#function:get_settings",
-      "line": 43,
+      "line": 44,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6739,7 +7408,7 @@
       "type": "defines",
       "source": "file:src/outreach/config.py",
       "target": "symbol:src/outreach/config.py#function:Settings.local_host_only",
-      "line": 36,
+      "line": 37,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6748,7 +7417,7 @@
       "type": "defines",
       "source": "file:src/outreach/config.py",
       "target": "symbol:src/outreach/config.py#function:Settings.use_psycopg_driver",
-      "line": 25,
+      "line": 26,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6757,7 +7426,7 @@
       "type": "defines",
       "source": "file:src/outreach/contacts.py",
       "target": "symbol:src/outreach/contacts.py#class:ContactInput",
-      "line": 36,
+      "line": 41,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6766,7 +7435,7 @@
       "type": "defines",
       "source": "file:src/outreach/contacts.py",
       "target": "symbol:src/outreach/contacts.py#function:contact_role_matches",
-      "line": 44,
+      "line": 49,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6775,7 +7444,7 @@
       "type": "defines",
       "source": "file:src/outreach/contacts.py",
       "target": "symbol:src/outreach/contacts.py#function:store_verified_contact",
-      "line": 52,
+      "line": 59,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7899,6 +8568,15 @@
     {
       "type": "defines",
       "source": "file:tests/test_config.py",
+      "target": "symbol:tests/test_config.py#function:test_job_freshness_defaults_to_fifteen_days_and_is_configurable",
+      "line": 42,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_config.py",
       "target": "symbol:tests/test_config.py#function:test_neon_url_requires_tls_and_uses_psycopg",
       "line": 10,
       "resolved": true,
@@ -7918,7 +8596,7 @@
       "type": "defines",
       "source": "file:tests/test_contacts.py",
       "target": "symbol:tests/test_contacts.py#function:test_bundle_import_persists_only_verified_contact",
-      "line": 65,
+      "line": 70,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7927,7 +8605,7 @@
       "type": "defines",
       "source": "file:tests/test_contacts.py",
       "target": "symbol:tests/test_contacts.py#function:test_contact_role_follows_company_stage",
-      "line": 28,
+      "line": 33,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7936,7 +8614,7 @@
       "type": "defines",
       "source": "file:tests/test_contacts.py",
       "target": "symbol:tests/test_contacts.py#function:test_store_verified_professional_contact",
-      "line": 32,
+      "line": 37,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7945,7 +8623,7 @@
       "type": "defines",
       "source": "file:tests/test_contacts.py",
       "target": "symbol:tests/test_contacts.py#function:test_wrong_stage_contact_rolls_back_import",
-      "line": 82,
+      "line": 87,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -8411,6 +9089,15 @@
     },
     {
       "type": "defines",
+      "source": "file:tests/test_terminal_cli.py",
+      "target": "symbol:tests/test_terminal_cli.py#function:test_terminal_approval_and_send_commands_parse",
+      "line": 4,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:tests/test_verification.py",
       "target": "symbol:tests/test_verification.py#function:_official",
       "line": 11,
@@ -8453,6 +9140,786 @@
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_acadza_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_acadza_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_acadza_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_raushang4_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_raushang4_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_raushang4_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run10_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run10_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run10_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run11_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run11_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run11_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run13_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run13_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run13_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run14_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run14_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run14_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run15_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run15_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run15_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run16_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run16_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run16_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run17_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run17_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run17_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run18_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run18_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run18_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run20_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run20_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run20_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run5_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run5_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run5_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run6_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run6_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run6_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run6_bundle.py",
+      "target": "runtime:python:runpy",
+      "specifier": "runpy",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run8_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run8_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run8_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run8_bundle.py",
+      "target": "runtime:python:runpy",
+      "specifier": "runpy",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run9_bundle.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run9_bundle.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_run9_bundle.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_startup_queue.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_startup_queue.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build_startup_queue.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-ai-next-batch.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-ai-next-batch.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-ai-remaining.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-ai-remaining.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-fullstack-next.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/build-fullstack-next.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 2,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:outreach.config",
+      "specifier": "outreach.config",
+      "line": 4,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:outreach.db",
+      "specifier": "outreach.db",
+      "line": 5,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:outreach.drafts",
+      "specifier": "outreach.drafts",
+      "line": 6,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:outreach.mail",
+      "specifier": "outreach.mail",
+      "line": 7,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:outreach.models",
+      "specifier": "outreach.models",
+      "line": 8,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:sqlalchemy",
+      "specifier": "sqlalchemy",
+      "line": 1,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_acadza.py",
+      "target": "package:pypi:sqlalchemy.orm",
+      "specifier": "sqlalchemy.orm",
+      "line": 2,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:outreach.config",
+      "specifier": "outreach.config",
+      "line": 4,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:outreach.db",
+      "specifier": "outreach.db",
+      "line": 5,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:outreach.drafts",
+      "specifier": "outreach.drafts",
+      "line": 6,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:outreach.mail",
+      "specifier": "outreach.mail",
+      "line": 7,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:outreach.models",
+      "specifier": "outreach.models",
+      "line": 8,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:sqlalchemy",
+      "specifier": "sqlalchemy",
+      "line": 1,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_raushang4.py",
+      "target": "package:pypi:sqlalchemy.orm",
+      "specifier": "sqlalchemy.orm",
+      "line": 2,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:outreach.config",
+      "specifier": "outreach.config",
+      "line": 6,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:outreach.db",
+      "specifier": "outreach.db",
+      "line": 7,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:outreach.drafts",
+      "specifier": "outreach.drafts",
+      "line": 8,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:outreach.mail",
+      "specifier": "outreach.mail",
+      "line": 9,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:outreach.models",
+      "specifier": "outreach.models",
+      "line": 10,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:sqlalchemy",
+      "specifier": "sqlalchemy",
+      "line": 3,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "package:pypi:sqlalchemy.orm",
+      "specifier": "sqlalchemy.orm",
+      "line": 4,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:.local/send_run13.py",
+      "target": "runtime:python:time",
+      "specifier": "time",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
     },
     {
       "type": "imports",
@@ -8589,7 +10056,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.bundles",
       "specifier": "outreach.bundles",
-      "line": 10,
+      "line": 12,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8599,7 +10066,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.config",
       "specifier": "outreach.config",
-      "line": 11,
+      "line": 13,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8609,7 +10076,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.context",
       "specifier": "outreach.context",
-      "line": 12,
+      "line": 14,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8619,7 +10086,17 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.db",
       "specifier": "outreach.db",
-      "line": 13,
+      "line": 15,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/__main__.py",
+      "target": "package:pypi:outreach.drafts",
+      "specifier": "outreach.drafts",
+      "line": 16,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8629,7 +10106,27 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.local_files",
       "specifier": "outreach.local_files",
-      "line": 14,
+      "line": 17,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/__main__.py",
+      "target": "package:pypi:outreach.mail",
+      "specifier": "outreach.mail",
+      "line": 18,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/__main__.py",
+      "target": "package:pypi:outreach.models",
+      "specifier": "outreach.models",
+      "line": 19,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8639,7 +10136,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.resume",
       "specifier": "outreach.resume",
-      "line": 15,
+      "line": 20,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8649,7 +10146,17 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:outreach.web",
       "specifier": "outreach.web",
-      "line": 16,
+      "line": 21,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/__main__.py",
+      "target": "package:pypi:sqlalchemy",
+      "specifier": "sqlalchemy",
+      "line": 9,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8659,7 +10166,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:sqlalchemy.orm",
       "specifier": "sqlalchemy.orm",
-      "line": 8,
+      "line": 10,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8669,7 +10176,7 @@
       "source": "file:src/outreach/__main__.py",
       "target": "package:pypi:uvicorn",
       "specifier": "uvicorn",
-      "line": 7,
+      "line": 8,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8709,9 +10216,29 @@
       "source": "file:src/outreach/__main__.py",
       "target": "runtime:python:pathlib",
       "specifier": "pathlib",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/__main__.py",
+      "target": "runtime:python:uuid",
+      "specifier": "uuid",
       "line": 5,
       "resolved": true,
       "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/outreach/bundles.py",
+      "target": "package:pypi:outreach.config",
+      "specifier": "outreach.config",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
       "extractor": "python-imports"
     },
     {
@@ -8729,7 +10256,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.drafts",
       "specifier": "outreach.drafts",
-      "line": 14,
+      "line": 15,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8739,7 +10266,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.foundation",
       "specifier": "outreach.foundation",
-      "line": 15,
+      "line": 16,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8749,7 +10276,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.identity",
       "specifier": "outreach.identity",
-      "line": 16,
+      "line": 17,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8759,7 +10286,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.matching",
       "specifier": "outreach.matching",
-      "line": 17,
+      "line": 18,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8769,7 +10296,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.models",
       "specifier": "outreach.models",
-      "line": 18,
+      "line": 19,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -8779,7 +10306,7 @@
       "source": "file:src/outreach/bundles.py",
       "target": "package:pypi:outreach.verification",
       "specifier": "outreach.verification",
-      "line": 26,
+      "line": 27,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -11456,6 +12983,16 @@
     },
     {
       "type": "imports",
+      "source": "file:tests/test_terminal_cli.py",
+      "target": "package:pypi:outreach.__main__",
+      "specifier": "outreach.__main__",
+      "line": 1,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:tests/test_verification.py",
       "target": "package:pypi:outreach.verification",
       "specifier": "outreach.verification",
@@ -11768,6 +13305,6 @@
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 874
+    "unresolvedCalls": 926
   }
 }

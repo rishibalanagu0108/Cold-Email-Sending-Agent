@@ -1,0 +1,30 @@
+{
+  "task": "CLI-APPROVE-SEND",
+  "gate": "terminal-cli-tests",
+  "kind": "command",
+  "attempt": "3befb3d6-dd4f-4d23-b183-7e7d5ac23cd4",
+  "command": "uv run pytest -q tests/test_terminal_cli.py",
+  "started_at": "2026-11-18T10:08:52.530Z",
+  "observed_at": "2026-11-18T10:08:56.466Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": ".                                                                        [100%]\n1 passed in 0.85s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+    "dirty": true
+  },
+  "source_hash": "c90cfbc92fcb8bc5364b4bac05b1ad5f7df34aca47b8719d701ae7a54ceba1f8",
+  "before_hash": "c90cfbc92fcb8bc5364b4bac05b1ad5f7df34aca47b8719d701ae7a54ceba1f8",
+  "config_hash": "bb6f8cbfa6a75ee584e0df1458bd34f058013c646423582d345c8e42e305b7d2",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "377e6b02b0173ac1db5864ca1a09e5112587529f47c49174fa1cf549ab75493c"
+}

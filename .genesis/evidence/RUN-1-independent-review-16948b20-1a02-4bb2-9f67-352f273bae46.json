@@ -1,0 +1,13 @@
+{
+  "task": "RUN-1",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "16948b20-1a02-4bb2-9f67-352f273bae46",
+  "human": "Project owner",
+  "reason": "User stated: I reviewed and approve RUN-1.",
+  "observed_at": "2026-10-10T08:29:04.802Z",
+  "source_hash": "ac15e48a42b3f89a4d1d3e1e0e3d0b5041492ced9001769b62f1096c4872fb08",
+  "config_hash": "8a032fff84fc1ab818e02539fb8fdf11ae5f91cdaa41d1fe3e23f900fd6b7ebd",
+  "reviewed_proofs": "9da013351676d53f10e52d12bf3b0fb190d32b8196a040394223d5615284d01b",
+  "hash": "d8bf9b474014049fd14fb67f558c05c3da7dba55ef56f420933b97d8689a3b64"
+}

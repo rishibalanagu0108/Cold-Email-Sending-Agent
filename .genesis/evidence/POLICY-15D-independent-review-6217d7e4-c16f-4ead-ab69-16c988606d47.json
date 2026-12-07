@@ -1,0 +1,13 @@
+{
+  "task": "POLICY-15D",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "6217d7e4-c16f-4ead-ab69-16c988606d47",
+  "human": "Rishik Kumar",
+  "reason": "Reviewed and approved the 15-day freshness diff, tests, and documentation updates.",
+  "observed_at": "2026-11-09T10:30:19.594Z",
+  "source_hash": "4ee68f68db76bb21b22692e93a7b9603a60674a7b33e65419f483958fa0c9467",
+  "config_hash": "cd401f3cf9d5b89cabdd2f7c1f876f471e4edf5cb1dccb5c3f8bbc5533b0fefb",
+  "reviewed_proofs": "b17987ab9a55d575ba10cb022f388b3388c9b45dfebeb30f0e659670018735ab",
+  "hash": "9e0e013cea08dd21e15f033dd5aaf9bad8de3e3be77506ccfee32a5eb1f08a6e"
+}

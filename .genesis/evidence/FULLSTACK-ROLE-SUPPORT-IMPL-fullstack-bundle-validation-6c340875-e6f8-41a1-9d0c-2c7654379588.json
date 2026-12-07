@@ -1,0 +1,30 @@
+{
+  "task": "FULLSTACK-ROLE-SUPPORT-IMPL",
+  "gate": "fullstack-bundle-validation",
+  "kind": "command",
+  "attempt": "6c340875-e6f8-41a1-9d0c-2c7654379588",
+  "command": "uv run outreach bundle validate .local/fullstack-support-fixture.json",
+  "started_at": "2026-11-19T17:18:02.306Z",
+  "observed_at": "2026-11-19T17:18:04.649Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "{\"valid\": true, \"eligible\": 1}\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+    "dirty": true
+  },
+  "source_hash": "324c18555ef9738ebe603d0c496c4484e1d104371a479ba84d8d7db428440dfa",
+  "before_hash": "324c18555ef9738ebe603d0c496c4484e1d104371a479ba84d8d7db428440dfa",
+  "config_hash": "0b64d2255ef6f8926e3c433391c957cdac355a4feebb0b575766270430148d60",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "ffd151a57334941460b8f10d1b5959a23f0195d0489c64303cd1801b68c51663"
+}

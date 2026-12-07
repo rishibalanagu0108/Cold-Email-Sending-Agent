@@ -1,6 +1,6 @@
 # AI Job Outreach
 
-A local, approval-first workflow for finding suitable AI roles with Codex CLI, preparing evidence-backed cold emails, and sending only messages you explicitly approve.
+A local, approval-first workflow for finding suitable AI and full-stack engineering roles with Codex CLI, preparing evidence-backed cold emails, and sending only messages you explicitly approve.
 
 ## Safety model
 
@@ -53,6 +53,15 @@ uv run outreach bundle import .local/preparation-bundle.json
 ```
 
 Then open `http://127.0.0.1:8000/review`. Review and approve drafts individually before using **Send approved batch**. Use **Sync Gmail replies** from the history page to update response and suppression status.
+
+The same explicit actions are available from the terminal:
+
+```bash
+uv run outreach draft approve DRAFT_ID
+uv run outreach send approved
+```
+
+The terminal commands use the same verification, evidence, approval-hash, attachment, pacing, idempotency, and send gates as the dashboard. `send approved` sends all currently approved drafts, or selected drafts when passed `--draft-id DRAFT_ID`.
 
 ## Development checks
 

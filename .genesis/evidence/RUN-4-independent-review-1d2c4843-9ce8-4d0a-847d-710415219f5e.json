@@ -1,0 +1,13 @@
+{
+  "task": "RUN-4",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "1d2c4843-9ce8-4d0a-847d-710415219f5e",
+  "human": "Rishik Kumar",
+  "reason": "The user explicitly reviewed the complete four-draft RUN-4 batch and wrote: I reviewed and approve all four—send them.",
+  "observed_at": "2026-10-10T14:43:27.571Z",
+  "source_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "config_hash": "51a504abcd1363cdb7e84892a199ccaa71915a5e244c0bae6641b72600517dad",
+  "reviewed_proofs": "0ecd38267ba0be7dad6f8ba4a39c6e20375ecfaeb6e7a49dc74cf05665e054a0",
+  "hash": "6852945716602db63b80ceeafe3d639a03b9a4904ea09eaf487ad63a7e3fc026"
+}

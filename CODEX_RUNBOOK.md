@@ -18,8 +18,8 @@ Use this only after the application is implemented, configured, and tested. Each
    `python -m outreach prepare-context --limit 20 --output .local/run-context.json`
 
 4. Read the context before searching. It contains prior companies, jobs, cooldowns, replies, and suppressions that must be excluded.
-5. Search recent, legally accessible AI-related roles. Prioritize official company postings and roles from the previous seven days.
-6. Reject stale, closed, unpaid, unrelated, over-senior, or location-ineligible roles. Do not bypass login, paywall, CAPTCHA, robots controls, rate limits, or source terms.
+5. Search recent, legally accessible AI and full-stack engineering roles. Prioritize official company postings and roles from the previous 15 days by default; set `JOB_FRESHNESS_DAYS` when a different bounded window is needed.
+6. Reject stale, closed, unpaid, unrelated, over-senior, or location-ineligible roles. Treat remote, hybrid, and onsite roles in any Indian city as location-eligible; roles outside India need explicit authorization evidence. Do not bypass login, paywall, CAPTCHA, robots controls, rate limits, or source terms.
 7. Canonicalize the company and job immediately. Do not research duplicates.
 8. Keep one strongest role for each company and no more than 20 companies total.
 9. Research the company using the job description and at least one credible company source. Store URLs and retrieval timestamps.

@@ -49,3 +49,5 @@ AI_ROLE_FAMILIES = {
     "mlops_engineer",
     "ml_platform_engineer",
 }
+
+SUPPORTED_ROLE_FAMILIES = AI_ROLE_FAMILIES | {"full_stack_engineer"}

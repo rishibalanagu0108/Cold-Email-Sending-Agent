@@ -1,0 +1,30 @@
+{
+  "task": "POLICY-15D",
+  "gate": "freshness-tests",
+  "kind": "command",
+  "attempt": "54a17377-8d1c-40ab-8737-0e9d40b0044e",
+  "command": "uv run pytest -q tests/test_bundle.py tests/test_matching.py",
+  "started_at": "2026-11-09T10:30:13.080Z",
+  "observed_at": "2026-11-09T10:30:16.799Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": ".............                                                            [100%]\n13 passed in 0.75s\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+    "dirty": true
+  },
+  "source_hash": "4ee68f68db76bb21b22692e93a7b9603a60674a7b33e65419f483958fa0c9467",
+  "before_hash": "4ee68f68db76bb21b22692e93a7b9603a60674a7b33e65419f483958fa0c9467",
+  "config_hash": "cd401f3cf9d5b89cabdd2f7c1f876f471e4edf5cb1dccb5c3f8bbc5533b0fefb",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "512612012ddfeeabacb3a6f66f1b5ef59a157b5ae7643c27a134c9d6c09262e7"
+}

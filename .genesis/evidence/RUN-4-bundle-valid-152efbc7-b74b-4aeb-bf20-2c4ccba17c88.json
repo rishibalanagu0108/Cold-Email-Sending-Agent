@@ -1,0 +1,30 @@
+{
+  "task": "RUN-4",
+  "gate": "bundle-valid",
+  "kind": "command",
+  "attempt": "152efbc7-b74b-4aeb-bf20-2c4ccba17c88",
+  "command": "uv run outreach bundle validate .local/preparation-bundle-run4.json",
+  "started_at": "2026-10-10T14:46:01.247Z",
+  "observed_at": "2026-10-10T14:46:03.321Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "{\"valid\": true, \"eligible\": 4}\n",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+    "dirty": true
+  },
+  "source_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "before_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "config_hash": "51a504abcd1363cdb7e84892a199ccaa71915a5e244c0bae6641b72600517dad",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "35618370bb96114cd2204f3712aac30fce7fb61bde8687f12b431327f7fb1c2b"
+}

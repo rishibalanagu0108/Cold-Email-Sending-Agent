@@ -1,0 +1,13 @@
+{
+  "task": "RUN-2",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "b98b094b-74fc-4bf5-8993-a3ca88246de1",
+  "human": "Rishik Kumar",
+  "reason": "User reviewed and approved the complete five-draft outreach batch on 2026-10-10.",
+  "observed_at": "2026-10-10T11:31:23.250Z",
+  "source_hash": "791dd3f9fcc0e7dc1c8f531da40ffc972b685f1321801ee827685cfe92b227e2",
+  "config_hash": "0bccb14d6db6850a0e94f22e42f07ff7a80cdebba9719ee61317d81dbc824845",
+  "reviewed_proofs": "862a79dcccffb9c6e4d33dac51c47fb8ebff6703fc6524f2a034edc5c4a501c2",
+  "hash": "80061565d8866b45cd5a6ed248a675ecb5465c0029a0661c8997ec581f0160f0"
+}

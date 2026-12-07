@@ -19,6 +19,7 @@ class Settings(BaseSettings):
     app_host: str = "127.0.0.1"
     app_port: int = 8000
     app_timezone: str = "Asia/Kolkata"
+    job_freshness_days: int = Field(default=15, ge=1, le=90)
 
     @field_validator("database_url")
     @classmethod

@@ -1,0 +1,30 @@
+{
+  "task": "POLICY-IN-ALL",
+  "gate": "location-policy",
+  "kind": "command",
+  "attempt": "c9cb7a19-2d75-41f8-bab5-fcfc5d4d7fc9",
+  "command": "git diff --check",
+  "started_at": "2026-11-09T11:49:05.661Z",
+  "observed_at": "2026-11-09T11:49:06.933Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "530ace7a90f8379c5dd0cda696d748ee3d665a9a",
+    "dirty": true
+  },
+  "source_hash": "215d92bb758dee0730f7cc90d69b3921e6d4fe4b2d5818988d03273c2496965d",
+  "before_hash": "215d92bb758dee0730f7cc90d69b3921e6d4fe4b2d5818988d03273c2496965d",
+  "config_hash": "dd9f992ef268793993ce8bfdf80944432f126c60023c898d438d31f00731e099",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "179f07da310c2147c36d08f46b2a39602d30c3493963b7513c40049d2820bcf0"
+}
